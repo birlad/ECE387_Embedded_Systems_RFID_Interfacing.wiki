@@ -19,8 +19,8 @@ Below are two wiring diagrams: one that shows the wiring in fritzing [2], and on
 Fritzing:
 ![image](https://user-images.githubusercontent.com/69487256/162602559-3c7fd2ef-3152-448a-81fd-445761d69265.png)  
 
+My setup:  
 
-My setup:
 ![image](https://user-images.githubusercontent.com/69487256/162602942-d6746a94-ee91-4c9e-9684-de988355e735.png)
 
 ## Compilation and Usage
