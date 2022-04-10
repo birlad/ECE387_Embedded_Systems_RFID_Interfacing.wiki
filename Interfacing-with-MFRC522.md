@@ -3,7 +3,7 @@ ECE387 A\
 Midterm Project**
 
 # MFRC522 Interfacing
-For this project, I interfaced with the MFRC522 (aka RC522) reader. This chip reads RFID/NFC tags, operating at 13.56 MHz frequency. I modified an existing library for using the MFRC522 with an Arduino Uno, or ATMega328P microprocessor. I added __ functionality.
+For this project, I interfaced with the MFRC522 (aka RC522) reader. This chip reads RFID/NFC tags, operating at 13.56 MHz frequency. I modified an existing library for using the MFRC522 with an Arduino Uno, or ATMega328P microprocessor [1]. I added __ functionality.
 
 ## Hardware
 I used the following to interface my MFRC522 reader with an Arduino Uno:
@@ -14,7 +14,7 @@ I used the following to interface my MFRC522 reader with an Arduino Uno:
 * Jumper Wires
 
 ## Wiring and Diagrams
-Below are two wiring diagrams: one that shows the wiring in fritzing (borrowed from __), and one that shows a picture of my setup. Having this exact wiring is important for the MFRC522 to function correctly on an Arduino Uno - the wiring WILL NEED to be different if using Arduino Mega or a different Arduino board.
+Below are two wiring diagrams: one that shows the wiring in fritzing [2], and one that shows a picture of my setup. Having this exact wiring is important for the MFRC522 to function correctly on an Arduino Uno - the wiring WILL NEED to be different if using Arduino Mega or a different Arduino board.
 
 Fritzing:
 ![image](https://user-images.githubusercontent.com/69487256/162602559-3c7fd2ef-3152-448a-81fd-445761d69265.png)
@@ -22,9 +22,14 @@ Fritzing:
 My setup:
 Image
 
+**Potential problems with wiring:**
+* Stuff
+
 ## Compilation and Usage
 Text
 
 ## Video Demo
 
 ## Resources
+[1] C Library used/modified
+[2] Miguel balboa RFID
