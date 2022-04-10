@@ -1,1 +1,0 @@
-Welcome to the RFID Interfacing wiki! In this project, I interfaced with the MFRC522 RFID/NFC Reader module.
