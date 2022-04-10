@@ -24,11 +24,16 @@ My setup:
 ![image](https://user-images.githubusercontent.com/69487256/162602942-d6746a94-ee91-4c9e-9684-de988355e735.png)
 
 ## Compilation and Usage
-Text
+To compile and run the library on your machine, you will first need to install the avr-gcc toolchain as per [https://blog.zakkemble.net/avr-gcc-builds/](https://blog.zakkemble.net/avr-gcc-builds/). Next, follow these steps to run the code on your Arduino (note that the comport in step 4 should match the comport that you are using. Check this in Arduino IDE):
+
+1. Text
+2. Text
+3. Text
+4. Text
 
 ## Video Demo
 Text
 
 ## Resources
-[1] C Library used/modified
-[2] Miguel balboa RFID
+[1] C Library used/modified\
+[2] [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid)
