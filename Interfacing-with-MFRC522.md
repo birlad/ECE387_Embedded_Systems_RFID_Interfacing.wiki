@@ -3,7 +3,7 @@ ECE387 A\
 Midterm Project**
 
 # MFRC522 Interfacing
-For this project, I interfaced with the MFRC522 (aka RC522) reader. This chip reads RFID/NFC tags, operating at 13.56 MHz frequency. I modified an existing library for using the MFRC522 with an Arduino Uno, or ATMega328P microprocessor [1]. I added __ functionality.
+For this project, I interfaced with the MFRC522 (aka RC522) reader. This chip reads RFID/NFC tags, operating at 13.56 MHz frequency. The tags need to be placed in close contact with the reader to be detected. I used an existing library for using the MFRC522 with an Arduino Uno, or ATMega328P microprocessor [1] to create a sample program that reads the UID of MIFARE Classic S50 Cards and prints the information to an HD44780 16x2 LCD (the library for the LCD was provided by Dr. Peter Jamieson).
 
 ## Hardware
 I used the following to interface my MFRC522 reader with an Arduino Uno:
