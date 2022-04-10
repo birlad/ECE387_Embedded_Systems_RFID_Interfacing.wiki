@@ -22,13 +22,13 @@ Fritzing:
 My setup:
 Image
 
-**Potential problems with wiring:**
-* Stuff
+** Troubleshooting: [https://github.com/miguelbalboa/rfid#troubleshooting](https://github.com/miguelbalboa/rfid#troubleshooting)
 
 ## Compilation and Usage
 Text
 
 ## Video Demo
+Text
 
 ## Resources
 [1] C Library used/modified
