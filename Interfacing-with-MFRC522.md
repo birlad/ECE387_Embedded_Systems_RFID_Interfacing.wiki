@@ -1,5 +1,5 @@
-**Dhruv Birla
-ECE387 A
+**Dhruv Birla\
+ECE387 A\
 Midterm Project**
 
 # MFRC522 Interfacing
