@@ -14,13 +14,13 @@ I used the following to interface my MFRC522 reader with an Arduino Uno:
 * Jumper Wires
 
 ## Wiring and Diagrams
-Below are two wiring diagrams: one that shows the wiring in fritzing [2], and one that shows a picture of my setup. Having this exact wiring is important for the MFRC522 to function correctly on an Arduino Uno - the wiring WILL NEED to be different if using Arduino Mega or a different Arduino board. I would recommend first trying to run Arduino IDE code after wiring everything up to make sure everything works. You can find the Arduino IDE library at [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid). After installing the library, try running the "DumpInfo" example in the library and compare your output to the output shown in [https://youtu.be/KQiVLEhzzV0?t=205](https://youtu.be/KQiVLEhzzV0?t=205) before proceeding further. For troubleshooting, check the tips provided at [https://github.com/miguelbalboa/rfid#troubleshooting](https://github.com/miguelbalboa/rfid#troubleshooting).
+Below are two wiring diagrams: one that shows the wiring in fritzing [2], and one that shows a picture of my setup. Having this exact wiring is important for the MFRC522 to function correctly on an Arduino Uno - the wiring WILL NEED to be different if using Arduino Mega or a different Arduino board. I would recommend first trying to run Arduino IDE code after wiring everything up to make sure everything works. You can find the Arduino IDE library at [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid). After installing the library, try running the "DumpInfo" example in the library and compare your output to the output shown in [https://youtu.be/KQiVLEhzzV0?t=205](https://youtu.be/KQiVLEhzzV0?t=205) before proceeding further. For troubleshooting, check [https://github.com/miguelbalboa/rfid#troubleshooting](https://github.com/miguelbalboa/rfid#troubleshooting).
 
 Fritzing:
 ![image](https://user-images.githubusercontent.com/69487256/162602559-3c7fd2ef-3152-448a-81fd-445761d69265.png)
 
 My setup:
-Image
+![image](https://user-images.githubusercontent.com/69487256/162602942-d6746a94-ee91-4c9e-9684-de988355e735.png)
 
 ## Compilation and Usage
 Text
