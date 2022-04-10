@@ -13,7 +13,7 @@ I used the following to interface my MFRC522 reader with an Arduino Uno:
 * Arduino Uno R3 - [https://www.amazon.com/Arduino-A000066-ARDUINO-UNO-R3/dp/B008GRTSV6](https://www.amazon.com/Arduino-A000066-ARDUINO-UNO-R3/dp/B008GRTSV6) (and a USB 2.0 A-Male to B-Male cord for programming the Arduino)
 * Jumper Wires
 
-## Pin Assignments and Wiring Diagram
+## Wiring and Diagrams
 Below are two wiring diagrams: one that shows the wiring in fritzing (borrowed from __), and one that shows a picture of my setup. Having this exact wiring is important for the MFRC522 to function correctly on an Arduino Uno - the wiring WILL NEED to be different if using Arduino Mega or a different Arduino board.
 
 Fritzing:
