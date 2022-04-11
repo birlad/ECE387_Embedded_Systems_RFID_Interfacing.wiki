@@ -14,10 +14,14 @@ I used the following to interface my MFRC522 reader with an Arduino Uno:
 * Jumper Wires
 
 ## Wiring and Diagrams
-Below are two wiring diagrams: one that shows the wiring in fritzing [2], and one that shows a picture of my setup (I followed the same wire colors as the fritzing for consistency). Having this exact wiring is important for the MFRC522 to function correctly on an Arduino Uno - the wiring WILL NEED to be different if using Arduino Mega or a different Arduino board. I would recommend first trying to run Arduino IDE code after wiring everything up to make sure everything works. You can find the Arduino IDE library at [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid). After installing the library, try running the "DumpInfo" example in the library and compare your output to the output shown in [https://youtu.be/KQiVLEhzzV0?t=205](https://youtu.be/KQiVLEhzzV0?t=205) before proceeding further. For troubleshooting, check [https://github.com/miguelbalboa/rfid#troubleshooting](https://github.com/miguelbalboa/rfid#troubleshooting).
+Below are three images: one that shows the wiring for the MFRC522 in fritzing [2], one that shows a picture of my wiring for the LCD screen in tinkercad, and one that shows a picture of my setup (I followed the same wire colors as the other diagrams for consistency). Having the exact wiring shown for the MFRC522 is important for it to function correctly on an Arduino Uno - the wiring WILL NEED to be different if using Arduino Mega or a different Arduino board. I would recommend first trying to run Arduino IDE code after wiring everything up to make sure everything works. You can find the Arduino IDE library at [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid). After installing the library, try running the "DumpInfo" example in the library and compare your output to the output shown in [https://youtu.be/KQiVLEhzzV0?t=205](https://youtu.be/KQiVLEhzzV0?t=205) before proceeding further. For troubleshooting, check [https://github.com/miguelbalboa/rfid#troubleshooting](https://github.com/miguelbalboa/rfid#troubleshooting).
 
-Fritzing:
+MFRC522 Wiring:
 ![image](https://user-images.githubusercontent.com/69487256/162602559-3c7fd2ef-3152-448a-81fd-445761d69265.png)  
+
+LCD Wiring:
+![image](https://user-images.githubusercontent.com/69487256/162648249-ac5a4fbe-413b-4af1-8d9f-e11dc2e6afe7.png)  
+
 
 My setup:  
 
