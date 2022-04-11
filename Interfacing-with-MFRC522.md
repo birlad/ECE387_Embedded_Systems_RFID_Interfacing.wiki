@@ -27,7 +27,7 @@ LCD Wiring:
 ![image](https://user-images.githubusercontent.com/69487256/162648249-ac5a4fbe-413b-4af1-8d9f-e11dc2e6afe7.png)  
 
 My setup:  
-![image](https://user-images.githubusercontent.com/69487256/162602942-d6746a94-ee91-4c9e-9684-de988355e735.png)
+![image](https://user-images.githubusercontent.com/69487256/162654337-6c876368-01f4-4020-898a-a18bee891741.png)
 
 ## Compilation and Usage
 To compile and run the library on your machine, you will first need to install the avr-gcc toolchain as per [https://blog.zakkemble.net/avr-gcc-builds/](https://blog.zakkemble.net/avr-gcc-builds/). Next, follow these steps to run the code on your Arduino (note that the comport in step 4 should match the comport that you are using. Check this in Arduino IDE):
