@@ -3,7 +3,7 @@ ECE387 A\
 Midterm Project**
 
 # MFRC522 Interfacing
-For this project, I interfaced with the MFRC522 (aka RC522) reader. This chip reads RFID/NFC tags, operating at 13.56 MHz frequency. The tags need to be placed in close contact with the reader to be detected. I attempted to find a working C library for using the MFRC522 with an Arduino Uno, or ATMega328P microprocessor [1] to create a sample program that reads the UID of MIFARE Classic S50 Cards and prints the information to an HD44780 16x2 LCD (the library for the LCD was provided by Dr. Peter Jamieson). Unfortunately, there are a lot of "libraries" out there that claim to work but I have not had any success working with them and wasn't able to test some others due to time constraints. Therefore, the sample program I have created contains some pseudocode in the form of comments. In the Resources section, I have provided a list of libraries that may work for this purpose, and a link to a library for Arduino IDE which works perfectly (this might be more useful to use for final projects).
+For this project, I interfaced with the MFRC522 (aka RC522) reader. This chip reads RFID/NFC tags, operating at 13.56 MHz frequency. The tags need to be placed in close contact with the reader to be detected. I attempted to find a working C library for using the MFRC522 with an Arduino Uno, or ATMega328P microprocessor to create a sample program that reads the UID of MIFARE Classic S50 Cards and prints the information to an HD44780 16x2 LCD (the library for the LCD was provided by Dr. Peter Jamieson). Unfortunately, there are a lot of "libraries" out there that claim to work but I have not had any success working with them and wasn't able to test some others due to time constraints. Therefore, the sample program I have created contains some pseudocode in the form of comments. In the Resources section, I have provided a list of libraries that may work for this purpose, and a link to a library for Arduino IDE which works perfectly (this might be more useful to use for final projects).
 
 ## Hardware
 I used the following to interface my MFRC522 reader with an Arduino Uno:
@@ -14,7 +14,7 @@ I used the following to interface my MFRC522 reader with an Arduino Uno:
 * Jumper Wires
 
 ## Wiring and Diagrams
-Below are three images: one that shows the wiring for the MFRC522 in fritzing [2], one that shows a picture of my wiring for the LCD screen in tinkercad, and one that shows a picture of my setup (I followed the same wire colors as the other diagrams for consistency). Having the exact wiring shown for the MFRC522 is important for it to function correctly on an Arduino Uno - the wiring WILL NEED to be different if using Arduino Mega or a different Arduino board. I would recommend first trying to run Arduino IDE code after wiring everything up to make sure everything works. You can find the Arduino IDE library at [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid). After installing the library, try running the "DumpInfo" example in the library and compare your output to the output shown in [https://youtu.be/KQiVLEhzzV0?t=205](https://youtu.be/KQiVLEhzzV0?t=205) before proceeding further. For troubleshooting, check [https://github.com/miguelbalboa/rfid#troubleshooting](https://github.com/miguelbalboa/rfid#troubleshooting).
+Below are three images: one that shows the wiring for the MFRC522 in fritzing, one that shows a picture of my wiring for the LCD screen in tinkercad, and one that shows a picture of my setup (I followed the same wire colors as the other diagrams for consistency). Having the exact wiring shown for the MFRC522 is important for it to function correctly on an Arduino Uno - the wiring WILL NEED to be different if using Arduino Mega or a different Arduino board. I would recommend first trying to run Arduino IDE code after wiring everything up to make sure everything works. You can find the Arduino IDE library at [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid). After installing the library, try running the "DumpInfo" example in the library and compare your output to the output shown in [https://youtu.be/KQiVLEhzzV0?t=205](https://youtu.be/KQiVLEhzzV0?t=205) before proceeding further. For troubleshooting, check [https://github.com/miguelbalboa/rfid#troubleshooting](https://github.com/miguelbalboa/rfid#troubleshooting).
 
 MFRC522 Wiring:
 ![image](https://user-images.githubusercontent.com/69487256/162602559-3c7fd2ef-3152-448a-81fd-445761d69265.png)  
@@ -37,10 +37,8 @@ To compile and run the library on your machine, you will first need to install t
 Text
 
 ## Resources
-[1] C Library used/modified\
-[2] [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid)
+* C Library used/modified\
+* Arduino IDE Library - [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid)
 
-### Potential libraries:
+### Potential C libraries for the MFRC522:
 * H
-
-Arduino IDE Library: [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid)
