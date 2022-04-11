@@ -38,7 +38,10 @@ Text
 
 ## Resources
 * Arduino IDE Library: [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid)
+    * This library is in C++, so maybe a C++ to C compiler could work - [https://llvm.org/](https://llvm.org/)
 * Demo of Arduino IDE library - "DumpInfo" example: [https://youtu.be/KQiVLEhzzV0?t=205](https://youtu.be/KQiVLEhzzV0?t=205)
 
-### Potential C libraries for the MFRC522:
-* H
+### Potential resources to find a C library for the MFRC522:
+* [https://github.com/luisfg30/rfid](https://github.com/luisfg30/rfid)
+* [https://github.com/SamEA/MRFC522_RFID](https://github.com/SamEA/MRFC522_RFID)
+* Multiple libraries here - [https://www.avrfreaks.net/forum/use-rfid-mifare-rc522-spi](https://www.avrfreaks.net/forum/use-rfid-mifare-rc522-spi)
