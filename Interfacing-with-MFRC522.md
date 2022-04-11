@@ -22,9 +22,7 @@ MFRC522 Wiring:
 LCD Wiring:
 ![image](https://user-images.githubusercontent.com/69487256/162648249-ac5a4fbe-413b-4af1-8d9f-e11dc2e6afe7.png)  
 
-
 My setup:  
-
 ![image](https://user-images.githubusercontent.com/69487256/162602942-d6746a94-ee91-4c9e-9684-de988355e735.png)
 
 ## Compilation and Usage
