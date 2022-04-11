@@ -28,13 +28,13 @@ My setup:
 ## Compilation and Usage
 To compile and run the library on your machine, you will first need to install the avr-gcc toolchain as per [https://blog.zakkemble.net/avr-gcc-builds/](https://blog.zakkemble.net/avr-gcc-builds/). Next, follow these steps to run the code on your Arduino (note that the comport in step 4 should match the comport that you are using. Check this in Arduino IDE):
 
-1. Text
-2. Text
-3. Text
-4. Text
+1. Use the avr-gcc.exe to create object files
+2. Use avr-gcc.exe to create executable files
+3. Use avr-objcopy to create hex files
+4. Use avrdude.exe to upload the code to the appropriate comport
 
 ## Video Demo
-Text
+
 
 ## Resources
 * Arduino IDE Library: [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid)
@@ -44,4 +44,5 @@ Text
 ### Potential resources to find a C library for the MFRC522:
 * [https://github.com/luisfg30/rfid](https://github.com/luisfg30/rfid)
 * [https://github.com/SamEA/MRFC522_RFID](https://github.com/SamEA/MRFC522_RFID)
+* [https://github.com/asif-mahmud/MIFARE-RFID-with-AVR](https://github.com/asif-mahmud/MIFARE-RFID-with-AVR)
 * Multiple libraries here - [https://www.avrfreaks.net/forum/use-rfid-mifare-rc522-spi](https://www.avrfreaks.net/forum/use-rfid-mifare-rc522-spi)
