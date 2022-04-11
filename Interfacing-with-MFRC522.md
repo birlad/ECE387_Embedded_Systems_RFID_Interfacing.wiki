@@ -37,8 +37,8 @@ To compile and run the library on your machine, you will first need to install t
 Text
 
 ## Resources
-* C Library used/modified\
-* Arduino IDE Library - [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid)
+* Arduino IDE Library: [https://github.com/miguelbalboa/rfid](https://github.com/miguelbalboa/rfid)
+* Demo of Arduino IDE library - "DumpInfo" example: [https://youtu.be/KQiVLEhzzV0?t=205](https://youtu.be/KQiVLEhzzV0?t=205)
 
 ### Potential C libraries for the MFRC522:
 * H
